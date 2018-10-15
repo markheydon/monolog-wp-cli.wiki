@@ -14,5 +14,9 @@ One of the great things of Monolog is you can add multiple handlers to output lo
 
 The WP-CLI code has its own built-in way of using --debug and --quiet, and WPCLIHandler supports their use.  Specifically, if you call something like ```wp my-command --quiet``` then only Monolog ERROR level log and above messages will be reported via the command line.  Equally calling ```wp my-command --debug``` will output DEBUG level log messages along with the WP-CLI debug messages.
 
+## Monolog outputs content and extra information with log messages, how can I enable that?
+
+By default, the WP-CLI command line output from this extension does not include the additional context or extra information with the log message.  To enable this either pass in 'true' for the '$verbose' parameter in the WPCLIHandler constructor or set WP_DEBUG to true in wp-config.php.
+
 
 
